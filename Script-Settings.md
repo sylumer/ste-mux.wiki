@@ -14,7 +14,7 @@ The following settings are incorporated into the file.
 
 
 - Note that the file names for the functions, and custome commmands are all "dot" files (they begin with a period (".")). This hides them from SwiftBar to stop them being treated as plugins by default.
-    - It is possible to point to custom command files in other folders as `realpath` is used to resolve any navigation that involves a path with a ".." in it.
+    - It is possible to point to custom command files in other folders as `realpath` is used to resolve any navigation that involves a path with a "`..`" in it.
 - The default icons are identical, but you can of course set them independently if you wish. Just note that when there are active sessions, the number of sessions (up to 9, after that an asterisk is displayed to keep things to a minimal width) is displayed as part of the plugin title.
 - The base64 decoding of `4purCg==` (the default for the icons) is `⛫`.
     - Base64 encoding was used as the `default` command that is used for writing to and reading from the PLIST file was throwing errors in the script for many non-alphabetic characters (emoji, *unusual* symbols, etc.) Converting to and from a base64 text string resolved the issue.
