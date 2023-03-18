@@ -63,10 +63,10 @@ Because `tmux` commands tend to be specific to the needs of the individual, all 
 
 If you uncomment the commands, the entries would appear like this.
 
-![[images/example-custom-tmux.png]]
+![](images/example-custom-tmux.png)
 
 ## Generic TMUX Commands
-Throughout these examples, you will see the use of the function `namedSessionAddition`. This function is defined in the [[Common Functions#`namedSessionAddition`|Common Functions]] section, and is intended to make the definition of a `tmux` command to *Ste-Mux*/SwiftBar, easier.
+Throughout these examples, you will see the use of the function `namedSessionAddition`. This function is defined in the [[Common Functions]] section, and is intended to make the definition of a `tmux` command to *Ste-Mux*/SwiftBar, easier.
 
 The first parameter of `namedSessionAddition` is the path to the main plugin script being run by SwiftBar. This is accessible through the `OSP` (Original Script Path) variable, which by default is set to be equal to an environment variable `STEMUX`, which is set by the main script.
 
