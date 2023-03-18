@@ -57,10 +57,10 @@ SwiftBar, and by extension *Ste-Mux* utilises a menu based system to access info
 # Example Commands
 The following examples are all available by default in the  `.ste-mux-custom.sh`. "Please Edit Me" section. All of the non-SSH commands are set to appear under the "Custom Commands" sub menu.
 
-![[images/example-custom.png]]
+![](../images/example-custom.png)
 
 ## Generic Shell Commands
-Throughout these examples, you will see the use of the function `runCommand`. This function is defined in the [[Common Functions#`runCommand`|Common Functions]] section, and is intended to make the definition of a shell command to *Ste-Mux*/SwiftBar, easier.
+Throughout these examples, you will see the use of the function `runCommand`. This function is defined in the [[Common Functions]] section, and is intended to make the definition of a shell command to *Ste-Mux*/SwiftBar, easier.
 
 The first parameter of `runCommand` is the path to the main plugin script being run by SwiftBar. This is accessible through the `OSP` (Original Script Path) variable, which by default is set to be equal to an environment variable `STEMUX`, which is set by the main script.
 
@@ -106,7 +106,7 @@ If you have a lot of SSH sessions you wish to add, you may wish to consider plac
 ### SSH to Mac Mini
 This command is commented out in the example file as it cannot be made generic enough to be applicable to everyone. If uncommented, it will appear at the root menu level as it does not use any hyphens at the start of the name, or specify a sub menu level at the end.
 
-![[images/example-ssh-mac-mini.png]]
+![](../images/example-ssh-mac-mini.png)
 
 When executed, this command will attempt to open a terminal SSH connection on port 22 to a device on the local network named "`macmini.local`". The user ID to be used in the connection is "`hal9000`".
 
