@@ -57,7 +57,7 @@ SwiftBar, and by extension *Ste-Mux* utilises a menu based system to access info
 # Example Commands
 The following examples are all available by default in the  `.ste-mux-custom.sh`. "Please Edit Me" section. All of the non-SSH commands are set to appear under the "Custom Commands" sub menu.
 
-![](../images/example-custom.png)
+![](images/example-custom.png)
 
 ## Generic Shell Commands
 Throughout these examples, you will see the use of the function `runCommand`. This function is defined in the [[Common Functions]] section, and is intended to make the definition of a shell command to *Ste-Mux*/SwiftBar, easier.
