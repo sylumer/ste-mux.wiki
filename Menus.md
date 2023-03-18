@@ -25,7 +25,7 @@ echo '------baz 1.2.2'
 echo '----bar-1.3'
 ```
 
-![[images/example-sub-menus.png]]
+![](images/example-sub-menus.png)
 
 # Menu Separators
 To create a section separator (horizontal line) in the *Ste-Mux* menus, to help break up sets of menu items, you can use a simple `echo` command to output three hyphens.
