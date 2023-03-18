@@ -1,5 +1,5 @@
 # Overview
-There are a number of items of metadata specified in the main script file that determine how Swift Bar will work with the script.
+There are a number of items of metadata specified in the main script file that determine how SwiftBar will work with the script.
 
 # Bitbar Settings
 The following metadata is used to define the plugin to SwiftBar for the about plugin page. It utilises the "*metadata format suggested by Bitbar*".
@@ -13,7 +13,6 @@ The following metadata is used to define the plugin to SwiftBar for the about pl
 ```
 
 - The version number will vary by release.
-
 
 # SwiftBar Settings
 The following metadata is used to enable/disable features of SwiftBar.

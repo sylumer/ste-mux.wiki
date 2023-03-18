@@ -6,7 +6,7 @@ The functions file that must be deployed alongside the main script file contains
 ## `namedSessionAddition`
 **Description:** 
 
-Build the commands for named sessions. A session name is only created when the session does not already exist. The menus are in efefct updating dynamically to show the option to start the nameed session only if it is not already running.
+Build the commands for named sessions. A session name is only created when the session does not already exist. The menus are in effect updating dynamically to show the option to start the named session only if it is not already running.
 
 | Parameter | Description |
 |:---------:|-------------|
@@ -39,14 +39,16 @@ Build the commands for an SSH session
 | 3         | User name to connect with. |
 | 4         | Server to connect to. |
 | 5         | SSH port for destination server (default 22). |
+| 6         | The level of sub-menu (0=root, 1=first, etc.) <sup id="a2">[2](#f2)</sup> |
 
+<b id="f2">2:</b> This parameter is optional. If omitted, the SSH command will be added at the menu's root level. [↩](#a2)
 
 **Example**
 
 ```sh
 # The command below would set up an entry called "SSH: Mac Mini".
 # When run, it would attempt to open an ssh-session for user 'hal9000' 
-# on a server called 'macmini' (on local), via port 22.
+# on a server called 'macmini' (on local), via port 22 at the root menu level.
 sshSessionAddition "$OSP" "SSH: Mac Mini" "hal9000" "macmini.local" "22"
 ```
 
@@ -61,12 +63,15 @@ Build the command to run an arbitrary command to run in the background.
 | 1         | Path to the original (main) script file. |
 | 2         | Name to be shown in SwiftBar menus. |
 | 3         | Command to execute. |
+| 4         | The level of sub-menu (0=root, 1=first, etc.) <sup id="a3">[3](#f3)</sup> |
+
+<b id="f3">3:</b> This parameter is optional. If omitted, the shell command will be added at the menu's root level. [↩](#a3)
 
 - When the command is built, it is actually held by SwiftBar, encoded as a base64 string. This allows it to be passed around with variable elements intact until such time as those placeholders should finally be substituted.
 
 **Example**
 
 ```sh
-# Open the Terminal application
-runCommand "$OSP" "Open Terminal" "open -a Terminal"
+# Open the Terminal application (added to a first level sub menu)
+runCommand "$OSP" "Open Terminal" "open -a Terminal" 1
 ```
