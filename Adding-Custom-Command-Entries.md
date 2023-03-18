@@ -106,7 +106,7 @@ If you have a lot of SSH sessions you wish to add, you may wish to consider plac
 ### SSH to Mac Mini
 This command is commented out in the example file as it cannot be made generic enough to be applicable to everyone. If uncommented, it will appear at the root menu level as it does not use any hyphens at the start of the name, or specify a sub menu level at the end.
 
-![](../images/example-ssh-mac-mini.png)
+![](images/example-ssh-mac-mini.png)
 
 When executed, this command will attempt to open a terminal SSH connection on port 22 to a device on the local network named "`macmini.local`". The user ID to be used in the connection is "`hal9000`".
 
