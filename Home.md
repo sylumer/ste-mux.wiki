@@ -3,10 +3,10 @@ Welcome to the wiki for the *Ste-Mux* plugin for [SwiftBar](https://www.barswift
 The wiki is not intended to teach you how to write your own custom commands beyond providing the documentation of how the plugin's helper functions work and providing worked examples for you to customise.
 
 # How do I get *Ste-Mux* installed?
-To install *Ste-Mux*, follow the steps in the [[Installation|installation guide]]. This also includes the steps on how to uninstall *Ste-Mux* should you decide you do not wish to use it any longer.
+To install *Ste-Mux*, follow the steps in the [[Installation]] guide. This also includes the steps on how to uninstall *Ste-Mux* should you decide you do not wish to use it any longer.
 
 # What does *Ste-Mux* do?
-*Ste-Mux* was primarily created to help manage `tmux` sessions, but it can also trigger other shell commands. Check out the [[Features|feature walkthrough]] for details.
+*Ste-Mux* was primarily created to help manage `tmux` sessions, but it can also trigger other shell commands. Check out the [[Features]] walkthrough for details.
 
 # How do I tailor *Ste-Mux* to my needs?
 *Ste-Mux* is intended to be tailored to your own needs. While it is entirely functional out-of-the-box, it becomes so much more useful when you configure it to support the way that you want to work.
