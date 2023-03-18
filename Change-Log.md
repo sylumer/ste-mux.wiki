@@ -1,6 +1,6 @@
 To check the version of *Ste-Mux* you are running, check the *Ste-Mux* plugin version listed in the *Code Plugins* section of SwiftBar's preferences. 
 
-![[images/plugin-info.png]]
+![](images/plugin-info.png)
 
 Note, the plugin details appear to be loaded when SwiftBar starts. You may need to restart SwiftBar to confirm the latest version number of a plugin.
 
