@@ -6,7 +6,7 @@ The following metadata is used to define the plugin to SwiftBar for the about pl
 
 ```
 # <bitbar.title>Ste-Mux</bitbar.title>
-# <bitbar.version>v0.0</bitbar.version>
+# <bitbar.version>v0.0.0</bitbar.version>
 # <bitbar.author>Stephen Millard</bitbar.author>
 # <bitbar.author.github>sylumer</bitbar.author.github>
 # <bitbar.desc>Personalised TMUX Manager for SwiftBar</bitbar.desc>
