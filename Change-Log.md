@@ -5,7 +5,7 @@ To check the version of *Ste-Mux* you are running, check the *Ste-Mux* plugin ve
 Note, the plugin details appear to be loaded when SwiftBar starts. You may need to restart SwiftBar to confirm the latest version number of a plugin.
 
 # 1.0 - Initial Public Release
-**Release Date:** 18 March 2023
+**Release Date:** 20 March 2023
 - First public release.
 - Open `tmux` session.
 - Open custom `tmux` session.
