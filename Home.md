@@ -1,5 +1,7 @@
 Welcome to the wiki for the *Ste-Mux* plugin for [SwiftBar](https://www.barswift.com/) This wiki is intended to provide you with all of the information you require to get up and running with the plugin and to customise it to suit your own needs.
 
+![](images/ate-mux.png)
+
 The wiki is not intended to teach you how to write your own custom commands beyond providing the documentation of how the plugin's helper functions work and providing worked examples for you to customise.
 
 # How do I get *Ste-Mux* installed?
